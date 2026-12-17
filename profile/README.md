@@ -10,19 +10,4 @@
 
 ## ✨ Lush Industries
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://lyzor.netlify.app/">
-        <img src="https://raw.githubusercontent.com/lushindustries/.github/main/media/beirut.png" width="100px;" alt="Doxiado">
-        <br />
-        <sub><b>beirùt</b></sub>
-        </img>
-      </a>
-      <br />
-      <a href="https://github.com/lockfilement" title="Owner">👑</a>
-    </td>
-  </tr>
-</table>
-
 </div>
